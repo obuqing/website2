@@ -116,6 +116,10 @@
             <h4>Low-Dimensional Policy Search with TabPFN-Guided Optimization</h4>
             <p>Developing a global policy-search framework for high-dimensional continuous-control problems. Task-relevant low-dimensional policy subspaces are learned online using gradient- and SVD-based methods, then searched using surrogate models such as TabPFN to predict returns and prioritize promising candidate policies.</p>
             <p>The framework is integrated with actor-critic methods including TD3 and evaluated in MuJoCo environments, with attention to convergence speed, sample efficiency, trust-region design, sampling strategies, and stability across random seeds.</p>
+            <figure class="figure">
+              <div class="figure-media light"><img src="assets/images/tabpfn/method-overview.png" alt="TabPFN-guided policy search: candidate policies in a low-dimensional parameter subspace are ranked by predicted return and refined across iterations" loading="lazy"></div>
+              <figcaption>TabPFN ranks candidate policies in a learned subspace; the search region is refined each iteration.</figcaption>
+            </figure>
             <div class="tags"><span>Reinforcement Learning</span><span>TabPFN</span><span>TD3</span><span>SVD</span><span>MuJoCo</span></div>
           </div>
         </article>
@@ -139,9 +143,9 @@
       <div class="project-grid">
         <article class="project-card featured reveal">
           <div class="project-topline"><span>01 / MULTI-UAV CONTROL</span><span class="project-year">2024</span></div>
-          <div class="project-visual multi-uav-visual">
-            <div class="payload"></div><div class="drone d1"></div><div class="drone d2"></div><div class="drone d3"></div><div class="drone d4"></div>
-            <div class="cable c1"></div><div class="cable c2"></div><div class="cable c3"></div><div class="cable c4"></div><div class="trajectory"></div>
+          <div class="project-visual project-photo fill">
+            <img class="bg" src="assets/images/multi-uav/field-test.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/images/multi-uav/field-test.png" alt="Four UAVs carrying a suspended payload with cables during an outdoor flight test" loading="lazy">
           </div>
           <h4>PPO-Based Cooperative Payload Transportation with Four UAVs</h4>
           <p>Built a MuJoCo model of a four-UAV suspended-payload system and used reinforcement learning to improve path planning and flight stability under payload mass and attitude disturbances. Reward penalties incorporated payload acceleration, attitude, and elapsed time so the controller could adapt its strategy during flight.</p>
@@ -151,7 +155,7 @@
 
         <article class="project-card reveal">
           <div class="project-topline"><span>02 / ROBOTIC VISION</span><span class="project-year">2022 - 2023</span></div>
-          <div class="project-visual vision-visual"><div class="target-box box1"></div><div class="target-box box2"></div><div class="crosshair"></div><div class="prediction-arc"></div></div>
+          <div class="project-visual project-photo"><img src="assets/images/robomaster/arena.webp" alt="RoboMaster competition arena during the national finals" loading="lazy"></div>
           <h4>RoboMaster Vision and Ballistic Prediction</h4>
           <p>Designed and optimized visual detection and firing algorithms for dynamic armor plates. The pipeline included target recognition and filtering, ballistic compensation, and Kalman-filter-based trajectory prediction for turret control.</p>
           <div class="achievement-line"><span>TEAM RESULT</span><strong>National First Prize · 3rd Place Nationally</strong></div>
@@ -161,7 +165,7 @@
 
         <article class="project-card reveal">
           <div class="project-topline"><span>03 / DISTRIBUTED ROBOTICS</span><span class="project-year">2022 - 2023</span></div>
-          <div class="project-visual cooperation-visual"><div class="agent a1">UAV</div><div class="agent a2">UAV</div><div class="agent a3">UGV</div><div class="coop-link cl1"></div><div class="coop-link cl2"></div><div class="coop-link cl3"></div></div>
+          <div class="project-visual project-photo contain"><img src="assets/images/uav-ugv/cooperation-diagram.png" alt="Two UAVs exchanging information while observing a ground vehicle, with minimum and maximum observation distances" loading="lazy"></div>
           <h4>UAV-UGV Cooperative Localization and Control</h4>
           <p>Combined visual pose estimation, information consensus filtering, distributed communication, and CBF-CLF constraints to support cooperative localization and control across aerial and ground robots.</p>
           <div class="tags"><span>UAV-UGV</span><span>Distributed Systems</span><span>CBF-CLF</span><span>Computer Vision</span></div>
@@ -179,7 +183,6 @@
           <div class="timeline-item"><div class="time">2021 - 2025</div><div><h4>South China University of Technology</h4><p class="muted">B.E. in Mechanical Engineering</p><p>GPA: 3.68 / 4.0 · Top 6%</p></div></div>
         </div>
         <div class="award-panel reveal">
-          <div class="terminal-line">$ cat selected_awards.txt</div>
           <div class="award"><span>2023 - 2024</span><strong>National Scholarship</strong></div>
           <div class="award"><span>2022 - 2023</span><strong>SCUT First-Class Scholarship</strong></div>
           <div class="award"><span>2022 - 2023</span><strong>RoboMaster National First Prize</strong></div>
